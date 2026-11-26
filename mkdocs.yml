@@ -1,0 +1,107 @@
+site_name: Network Security | Blue Team
+docs_dir: docs
+theme: mkdocs
+nav:
+- Home: index.md
+- Learning Path: learning-path.md
+- Network Security Systems & Architecture:
+  - Indeks: 01-architecture/index.md
+  - Adresacja, VLAN i ACL: 01-architecture/adresacja-vlan-i-acl.md
+  - Ćwiczenia projektowe: 01-architecture/cwiczenia-projektowe.md
+  - DMZ, proxy i poczta: 01-architecture/dmz-proxy-i-poczta.md
+  - Model klient–serwer i peer-to-peer: 01-architecture/model-klientserwer-i-peer-to-peer.md
+  - Redundancja, HA i SLA: 01-architecture/redundancja-ha-i-sla.md
+  - Systemy ochronne: 01-architecture/systemy-ochronne.md
+  - Urządzenia i przepływ danych: 01-architecture/urzadzenia-i-przeplyw-danych.md
+- Secure Management & Access:
+  - Indeks: 02-access-control/index.md
+  - Analiza komunikacji: 02-access-control/analiza-komunikacji.md
+  - Identyfikacja, uwierzytelnianie, autoryzacja i rozliczalność: 02-access-control/identyfikacja-uwierzytelnianie-autoryzacja-i-rozliczalnosc.md
+  - IEEE 802.1X / EAP / EAPOL: 02-access-control/ieee-802-1x-eap-eapol.md
+  - RADIUS: 02-access-control/radius.md
+  - TACACS+: 02-access-control/tacacs.md
+- Network Attacks & Mitigation:
+  - Indeks: 03-attacks-mitigation/index.md
+  - ARP, MAC spoofing i ARP poisoning: 03-attacks-mitigation/arp-mac-spoofing-i-arp-poisoning.md
+  - Bezpieczeństwo dynamicznego routingu: 03-attacks-mitigation/bezpieczenstwo-dynamicznego-routingu.md
+  - CAM table overflow / MAC flooding: 03-attacks-mitigation/cam-table-overflow-mac-flooding.md
+  - CDP i LLDP reconnaissance: 03-attacks-mitigation/cdp-i-lldp-reconnaissance.md
+  - DHCP attacks / DHCP snooping: 03-attacks-mitigation/dhcp-attacks-dhcp-snooping.md
+  - NTP attacks: 03-attacks-mitigation/ntp-attacks.md
+  - Port security: 03-attacks-mitigation/port-security.md
+  - VLAN hopping i DTP: 03-attacks-mitigation/vlan-hopping-i-dtp.md
+- Network Traffic Analysis:
+  - Indeks: 04-traffic-analysis/index.md
+  - File extraction: 04-traffic-analysis/file-extraction.md
+  - Microsoft Network Monitor 3.4: 04-traffic-analysis/microsoft-network-monitor-3-4.md
+  - NetworkMiner (NFAT): 04-traffic-analysis/networkminer-nfat.md
+  - Statystyki: 04-traffic-analysis/statystyki.md
+  - Wireshark, przechwytywanie i analiza: 04-traffic-analysis/wireshark-przechwytywanie-i-analiza.md
+- Practical Cryptography:
+  - Indeks: 05-cryptography/index.md
+  - ASCII, binary, hex i Base64: 05-cryptography/ascii-binary-hex-i-base64.md
+  - Digital signature, PKI i TLS: 05-cryptography/digital-signature-pki-i-tls.md
+  - Funkcje skrótu: 05-cryptography/funkcje-skrotu.md
+  - Kryptografia i metody reprezentacji danych: 05-cryptography/kryptografia-i-metody-reprezentacji-danych.md
+  - Szyfrowanie symetryczne i asymetryczne: 05-cryptography/szyfrowanie-symetryczne-i-asymetryczne.md
+  - Szyfry klasyczne i Enigma: 05-cryptography/szyfry-klasyczne-i-enigma.md
+- Firewall Fundamentals:
+  - Indeks: 06-firewalls/index.md
+  - 'Firewall: definicja, reguły i typy': 06-firewalls/firewall-definicja-reguly-i-typy.md
+  - NAT / Port forwarding: 06-firewalls/nat-port-forwarding.md
+  - pfSense: 06-firewalls/pfsense.md
+- VPN Technologies:
+  - Indeks: 07-vpn/index.md
+  - OpenVPN i WireGuard: 07-vpn/openvpn-i-wireguard.md
+  - PPTP, L2TP, IPsec: 07-vpn/pptp-l2tp-ipsec.md
+  - Tor i onion routing: 07-vpn/tor-i-onion-routing.md
+  - VPN i tunelowanie: 07-vpn/vpn-i-tunelowanie.md
+- Network Monitoring:
+  - Indeks: 08-monitoring/index.md
+  - Monitoring i NOC: 08-monitoring/monitoring-i-noc.md
+  - Nagios i LibreNMS: 08-monitoring/nagios-i-librenms.md
+  - NetFlow: 08-monitoring/netflow.md
+  - NetWitness Investigator: 08-monitoring/netwitness-investigator.md
+  - SNMP: 08-monitoring/snmp.md
+  - SPI / MPI / DPI: 08-monitoring/spi-mpi-dpi.md
+- IPS & IDS Concepts:
+  - Indeks: 09-ids-ips/index.md
+  - IDS i IPS — architektura i rozmieszczenie: 09-ids-ips/ids-i-ips-architektura-i-rozmieszczenie.md
+  - Metody detekcji: 09-ids-ips/metody-detekcji.md
+  - Narzędzia: 09-ids-ips/narzedzia.md
+  - Składnia reguł: 09-ids-ips/skladnia-regul.md
+  - Tuning i logi: 09-ids-ips/tuning-i-logi.md
+  - Workflow analityka: 09-ids-ips/workflow-analityka.md
+- Laboratoria:
+  - Indeks: labs/index.md
+  - NS-01-LS1 — Traffic Investigation: labs/ns-01-ls1.md
+  - NS-02-LS1 — Configure & Verify AAA: labs/ns-02-ls1.md
+  - NS-02-LS2 — 802.1X Authentication: labs/ns-02-ls2.md
+  - NS-03-LS1 — Layer 2 Mitigation: labs/ns-03-ls1.md
+  - NS-03-LS2 — Layer 3 Mitigation: labs/ns-03-ls2.md
+  - NS-04-LS1 — Installing Wireshark: labs/ns-04-ls1.md
+  - NS-04-LS2 — Advanced Analysis: labs/ns-04-ls2.md
+  - NS-04-LS3 — Extracting Files: labs/ns-04-ls3.md
+  - NS-04-LS4 — Network Monitor: labs/ns-04-ls4.md
+  - NS-05-LS1 — Base64 Manual Encoding: labs/ns-05-ls1.md
+  - NS-05-LS2 — Rainbow Table Hash Cracking: labs/ns-05-ls2.md
+  - NS-05-LS3 — Encryption Games: labs/ns-05-ls3.md
+  - NS-06-LS1 — Pass or Block: labs/ns-06-ls1.md
+  - NS-06-LS2 — pfSense Installation: labs/ns-06-ls2.md
+  - NS-06-LS3 — pfSense Rule Configuration: labs/ns-06-ls3.md
+  - NS-06-LS4 — Port Forwarding: labs/ns-06-ls4.md
+  - NS-07-LS1 — IPsec Configuration: labs/ns-07-ls1.md
+  - NS-07-LS2 — Installing and Configuring the TOR Browser: labs/ns-07-ls2.md
+  - NS-07-LS3 — OpenVPN Configuration: labs/ns-07-ls3.md
+  - NS-08-LS1 — Configure SNMP: labs/ns-08-ls1.md
+  - NS-08-LS2 — Nagios Installation & Configuration: labs/ns-08-ls2.md
+  - NS-08-LS3 — NW Investigator Challenge: labs/ns-08-ls3.md
+  - NS-09-LS1 — Suricata Installation: labs/ns-09-ls1.md
+  - NS-09-LS2 — Anomaly Detection: labs/ns-09-ls2.md
+  - NS-09-LS3 — IP Investigation: labs/ns-09-ls3.md
+- Projekt: projects/pfsense-suricata.md
+- Reference:
+  - Komendy, konfiguracje i filtry: reference/commands.md
+  - Protokoły i porty: reference/protocols-ports.md
+  - Linki i zasoby: reference/resources.md
+  - Programy i narzędzia: reference/tools.md
