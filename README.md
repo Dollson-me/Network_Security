@@ -1,7 +1,6 @@
 # Network Security | Blue Team Knowledge Base
 
-Samodzielna baza wiedzy o bezpieczeństwie sieci, administracji i analizie incydentów. Teoria, konfiguracje i instrukcje laboratoryjne w Markdown.
-
+Baza wiedzy o bezpieczeństwie sieci, administracji i analizie incydentów. Teoria, konfiguracje i instrukcje laboratoryjne.
 ## Nawigacja
 
 1. [Network Security Systems & Architecture](docs/01-architecture/index.md)
@@ -61,8 +60,6 @@ Samodzielna baza wiedzy o bezpieczeństwie sieci, administracji i analizie incyd
 | Snorpy, Suricata Threat-Hunting Rules | Tworzenie i analiza sygnatur |
 
 ## Linki i materiały dodatkowe
-
-Historyczne adresy nie zostały sprawdzone online. Dostęp do plików szkoleniowych może wymagać uprawnień; przed publikacją repo sprawdź zakres udostępnienia linków prywatnych.
 
 ### Platformy, pliki ćwiczeń i dostęp
 
