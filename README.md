@@ -66,7 +66,6 @@ Historyczne adresy nie zostały sprawdzone online. Dostęp do plików szkoleniow
 
 ### Platformy, pliki ćwiczeń i dostęp
 
-- <https://www.hackampus.com/book/497>
 - <https://beyond.hackampus.com/canvas/general/general-cRf58-2022.01.24.04.42.10-Extra%20Files.rar>
 - <https://beyond.hackampus.com/canvas/general/general-Veygu-2022.01.24.04.44.34-Extra%20Files.rar>
 - <https://drive.google.com/drive/folders/1xr-xxTLUxpOV4S3jHrWBmL57BKZEMad4?usp=sharing>
@@ -80,7 +79,7 @@ Historyczne adresy nie zostały sprawdzone online. Dostęp do plików szkoleniow
 - <https://beyond.hackampus.com/canvas/general/general-B3wJw-2023.08.08.07.55.03-NS-04-L1%20Installing%20Wireshark.pdf>
 - <https://ln5.sync.com/dl/6590efdb0/5cqptub9-t7apvd3u-6987ncj3-kc8gzasq?sync_id=11201546600007>
 - <https://hackerusa-my.sharepoint.com/:u:/p/ed/EdWk05eyZZpBm03FAoe79WIBwV9zWD7PbegB3K2DP-cc6Q>
-- <https://ln5.sync.com/dl/6590efdb0/5cqptub9-t7apvd3u-6987ncj3-kc8gzasq?sync_id=11201547250007>
+
 
 ### Sieci, architektura i Cisco
 
