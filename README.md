@@ -2,12 +2,18 @@
 
 Baza wiedzy o bezpieczeństwie sieci, administracji i analizie incydentów. 
 
-## Learning Path
-
 - [Learning Path](LEARNING-PATH.md)
 
-## Knowledge Base 
+- [Network Security Project](docs/projects)
 
+### References
+- [Laboratories](docs/labs/index.md)
+- [Commands Reference](docs/reference/commands.md)
+- [Protocols & Ports](docs/reference/protocols-ports.md)
+- [Tools & Software](docs/reference/tools.md)
+- [Resources](docs/reference/resources.md)
+
+### Knowledge Base 
 1. [Network Security Systems & Architecture](docs/01-architecture/index.md)
 2. [Secure Management & Access](docs/02-access-control/index.md)
 3. [Network Attacks & Mitigation](docs/03-attacks-mitigation/index.md)
@@ -18,60 +24,18 @@ Baza wiedzy o bezpieczeństwie sieci, administracji i analizie incydentów.
 8. [Network Monitoring](docs/08-monitoring/index.md)
 9. [IPS & IDS Concepts](docs/09-ids-ips/index.md)
 
-## [Laboratories](docs/labs/index.md)
-
-- [NS-01-LS1 — Traffic Investigation](ns-01-ls1.md)
-- [NS-02-LS1 — Configure & Verify AAA](ns-02-ls1.md)
-- [NS-02-LS2 — 802.1X Authentication](ns-02-ls2.md)
-- [NS-03-LS1 — Layer 2 Mitigation](ns-03-ls1.md)
-- [NS-03-LS2 — Layer 3 Mitigation](ns-03-ls2.md)
-- [NS-04-LS1 — Installing Wireshark](ns-04-ls1.md)
-- [NS-04-LS2 — Advanced Analysis](ns-04-ls2.md)
-- [NS-04-LS3 — Extracting Files](ns-04-ls3.md)
-- [NS-04-LS4 — Network Monitor](ns-04-ls4.md)
-- [NS-05-LS1 — Base64 Manual Encoding](ns-05-ls1.md)
-- [NS-05-LS2 — Rainbow Table Hash Cracking](ns-05-ls2.md)
-- [NS-05-LS3 — Encryption Games](ns-05-ls3.md)
-- [NS-06-LS1 — Pass or Block](ns-06-ls1.md)
-- [NS-06-LS2 — pfSense Installation](ns-06-ls2.md)
-- [NS-06-LS3 — pfSense Rule Configuration](ns-06-ls3.md)
-- [NS-06-LS4 — Port Forwarding](ns-06-ls4.md)
-- [NS-07-LS1 — IPsec Configuration](ns-07-ls1.md)
-- [NS-07-LS2 — Installing and Configuring the TOR Browser](ns-07-ls2.md)
-- [NS-07-LS3 — OpenVPN Configuration](ns-07-ls3.md)
-- [NS-08-LS1 — Configure SNMP](ns-08-ls1.md)
-- [NS-08-LS2 — Nagios Installation & Configuration](ns-08-ls2.md)
-- [NS-08-LS3 — NW Investigator Challenge](ns-08-ls3.md)
-- [NS-09-LS1 — Suricata Installation](ns-09-ls1.md)
-- [NS-09-LS2 — Anomaly Detection](ns-09-ls2.md)
-- [NS-09-LS3 — IP Investigation](ns-09-ls3.md)
 
 
-## Final Project
-
-[Network Security Project](docs/projects)
-
-## References
-
-- [Commands Reference](docs/reference/commands.md)
-- [Protocols & Ports](docs/reference/protocols-ports.md)
-- [Tools & Software](docs/reference/tools.md)
-- [Resources](docs/reference/resources.md)
-
-## Programy i narzędzia
+### Programy i narzędzia
 
 | Program / technologia | Zastosowanie |
 |---|---|
 | Cisco Packet Tracer | Symulacja sieci i konfiguracja IOS, AAA, 802.1X, VLAN, SNMP |
 | GNS3 | Emulacja/symulacja infrastruktury sieciowej |
-| VirtualBox | Maszyny Windows, Kali, pfSense, Nagios; NAT/Internal/Host-only/Bridged |
-| VirtualBox Guest Additions | Integracja VM i transfer plików |
-| Kali Linux, Debian, Ubuntu, Windows 10, Windows Server 2012 | Systemy laboratoryjne |
-| Wireshark, tshark, Npcap | Przechwytywanie, filtry, statystyki, dekodowanie; Npcap to sterownik |
+| Systemy laboratoryjne | Kali Linux, Debian, Ubuntu, Windows 10, Windows Server |
+| Wireshark, tshark, Npcap | Przechwytywanie, filtry, statystyki, dekodowanie|
 | NetworkMiner | NFAT, rekonstrukcja plików i hostów |
 | Microsoft Network Monitor 3.4, .NET Framework 4.5 | Analiza procesów i ruchu na Windows |
-| Chrome, Firefox, przeglądarki WWW | Obsługa GUI i testy HTTP |
-| Draw.io / diagrams.net | Diagramy i topologie |
 | Apache HTTP Server, mod_proxy_balancer, Nginx, HAProxy | Serwery WWW i load balancing |
 | F5 BIG-IP ADC/LTM/Link Controller, Cisco ACE/CSS/CSM, Citrix ADC, Barracuda Load Balancer, Kemp LoadMaster | Balancery sprzętowe i aplikacyjne |
 | Cisco IOS, RADIUS, TACACS+, Active Directory | Zarządzanie i uwierzytelnianie |
@@ -82,8 +46,6 @@ Baza wiedzy o bezpieczeństwie sieci, administracji i analizie incydentów.
 | pfSense CE, FreeBSD | Firewall, router, NAT, VPN, pakiety |
 | Fortinet, Cisco, Palo Alto, Check Point | Komercyjne firewalle |
 | XAMPP, Apache, FileZilla | Usługi HTTP i FTP w labie |
-| OpenSSH, wget, curl, ping, Telnet | Diagnostyka i testy usług |
-| RRAS, Windows VPN client | PPTP i L2TP/IPsec (historyczne demonstracje) |
 | Tor Browser, OpenVPN, VPNBook, WireGuard | Tunelowanie i prywatność |
 | Nagios Core/XI, OP5, LibreNMS | Monitoring infrastruktury |
 | MIB Browser, Windows SNMP, WMI SNMP Provider | Zarządzanie przez SNMP |
@@ -93,9 +55,7 @@ Baza wiedzy o bezpieczeństwie sieci, administracji i analizie incydentów.
 | Nmap, Ncrack, hping3 | Kontrolowane testy detekcji w labie |
 | WHOIS, IPVoid, WhatIsMyIP | Informacje o IP i reputacji |
 | KQL, MustLearnKQL, DFIRDiva | Dodatkowa nauka analizy zdarzeń |
-| TryHackMe, Hack The Box, Hackampus, Cywar | Platformy ćwiczeń |
 | PacketLife, CloudShark, RFC Editor, root-servers.org | Capture, protokoły i infrastruktura DNS |
-| uptime, top, htop, nslookup, dig | Diagnostyka systemu i DNS |
 | Snorpy, Suricata Threat-Hunting Rules | Tworzenie i analiza sygnatur |
 
 ## Linki i materiały dodatkowe
