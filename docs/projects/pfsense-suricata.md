@@ -1,5 +1,66 @@
 # Final Project — pfSense, NAT i Suricata
 
+## Polecenie
+
+Task 1: Blocking Unwanted Traffic
+
+A primary complaint of GoodCorp's HR is that some emplovees spend time with apps they should not use. For example, an employee was caught several times playing online games when he should have been placing orders on supplier websites. The HR manager has requested that you block the games and get the employee to focus more on his job.
+You know HTTP is important for GoodCorp's business and should be accessible. Web traffic is your company's most common communication with its customers and suppliers. It definitely should not be blocked. For this project, the IMP protocol is used for gaming.
+
+Tip: In real life, port numbers, destination addresses, and source addresses can be different, but the concept of blocking one traffic type (or destination) while allowing others is the same. Therefore, you only need to create a firewall rule that disables traffic other than
+HTTP in this project.
+
+These are the steps you need to follow:
+1. On your Debian VM, test that traffic is allowed.
+- a. Use a terminal to run pings to different LAN addresses (the VMs).
+- b. Test ping 4.2.2.2
+- c. Test ping 8.8.8.8
+2. On the pfSense management webpage, configure the WAN interface, allowing traffic (deselect the block) for private networks and loopback addresses.
+3. For the LAN interface, create a firewall rule blocking traffic not allowed for a specific destination.
+- a. Use 8.8.8.8 as the destination to be blocked for IMP.
+- b. Another request: Set pfSense to log packets that match the rule.
+4. Ping both WAN addresses again.
+
+
+Task 2: Quick Solution for Remote Access
+
+During the COVID-19 outbreak, some services needed to be performed remotely. An employee requires access to systems running on the web server at the HQ office and the ability to manage the web server that runs on the Ubuntu VM via SSH.
+The warehouse manager requested VPN access for the employees. Still, while the firewall is not licensed and configured to work as needed, he wants the employee to have temporary access via other means. He asks you to make the web server and SSH service available for connection from remote networks, and you need to come up with a logical solution for the issue. What would that solution be?
+
+Tip: Think about a solution to forward traffic from the WAN to the LAN web server. Remember that you will need to ensure the web server and SSH service (on the Ubuntu VM) are functioning.
+
+1. Test access to your web server from the host machine. What is the issue in accessing the web server from your host machine?
+2. Test access to the web server from the Debian VM to verify its functionality.
+3. Test access to the SSH service from the Debian VM to verify its functionality. Use the Ubuntu user credentials username: Ubuntu, password: ubuntu123
+4. In pfSense, create a NAT port forwarding rule to translate your external requests (SSH and HTTP) to internal addresses.
+Note: Set the NAT rule to automatically create a firewall rule on the WAN port to authorize the traffic. Test access to vour web server from your physical host by accessing the website.
+
+Task 3: The All-Seeing Eye 
+
+The company's CISO decided to implement a detection and prevention system against potential known network attacks. She put you in charge of the implementation. You were asked to set up a mechanism capable of detecting DoS and Brute-force attacks and verifying that they function correctly.
+Tip: Search for a service compatible with pfSense that can provide the requirements specified by the CISO.
+
+Questions and tasks:
+1. Which service can provide a solution to the CISO's requirements?
+2. Check pfSense's current version and update it if it is below 2.4.5. (already done it)
+3. Install the Suricata package required to accomplish the detection and prevention tasks. (Also I’ve done it)
+4. Configure custom rules to detect abnormal traffic received by the WAN interface.
+
+Use the following rules:
+
+- alert tcp any any -> any 22 (msg: "SSH Brute-Force Detected"; flags: S+; threshold: type both, track by_sc, count 5, seconds 30; sid:5551; rev: 1;)
+- alert tcp any any -> any 80 (msg: "HTTP DoS Detected"; flags: S; threshold: type both, track by_dst, count 500, seconds 5; classtype:misc-activity; sid:5;)
+
+5. Start the Kali Linux machine, execute the following command for 30 seconds, and then press Ctri+C to stop: ncrack -p 22 --user ubuntu -P /usr/share/wordlists/rockyou.txt [pfsense WAN address]
+Note: The command will run a Brute-force attack, explained in detail in later courses. Press Ctr/+C to stop the attack.
+
+When the attack ends, run the following command for 30 seconds and then press CtrI+C to stop: hping3 -S - flood -V -p 80 [pfsense WAN address]
+Note: The command will run a DoS attack. Press Ctri+C to stop the attack.
+
+6. What evidence can you provide to show that everything works as expected and that the attacks were detected?
+
+
+
 ## Topologia i adresacja
 
 | Urządzenie | IP | Rola |
