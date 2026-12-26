@@ -2,11 +2,12 @@
 
 Baza wiedzy o bezpieczeństwie sieci, administracji i analizie incydentów. 
 
-- [Learning Path](LEARNING-PATH.md)
-
-- [Network Security Project](docs/projects)
+|...| [**Network Security Final Project**](docs/projects) |
+|---|---|
+| Opis | Zaprojektowałem i wdrożyłem infrastrukturę bezpieczeństwa sieciowego z wykorzystaniem pfSense, Suricata oraz systemów Linux. Projekt obejmował segmentacje WAN i LAN, ustalenie polityk filtrowania ruchu sieciowego, konfigurację NAT i przekierowania portów oraz analizę dostępności usług Apache i OpenSSH. Opracowałem system wykrywania nieuprawnionego dostępu w Suricata oraz stwożyłem własne reguły detekcji wielokrotnych prób połączeń SSH i nietypowego natężenia ruchu TCP, a następnie przeprowadziłem kontrolowane testy skuteczności zaimplementowanych mechanizmów.|
 
 ### References
+- [Learning Path](LEARNING-PATH.md)
 - [Laboratories](docs/labs/index.md)
 - [Commands Reference](docs/reference/commands.md)
 - [Protocols & Ports](docs/reference/protocols-ports.md)
